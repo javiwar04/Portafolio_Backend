@@ -1,0 +1,14 @@
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\bin\Debug\net8.0\AccesoDatos.deps.json
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\bin\Debug\net8.0\AccesoDatos.runtimeconfig.json
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\bin\Debug\net8.0\AccesoDatos.dll
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\bin\Debug\net8.0\AccesoDatos.pdb
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\obj\Debug\net8.0\AccesoDatos.csproj.AssemblyReference.cache
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\obj\Debug\net8.0\AccesoDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\obj\Debug\net8.0\AccesoDatos.AssemblyInfoInputs.cache
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\obj\Debug\net8.0\AccesoDatos.AssemblyInfo.cs
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\obj\Debug\net8.0\AccesoDatos.csproj.CoreCompileInputs.cache
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\obj\Debug\net8.0\AccesoDatos.dll
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\obj\Debug\net8.0\refint\AccesoDatos.dll
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\obj\Debug\net8.0\AccesoDatos.pdb
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\obj\Debug\net8.0\AccesoDatos.genruntimeconfig.cache
+C:\Users\javie\OneDrive\Escritorio\final\Backend_Proyecto-main\Portafolio_Backend\AccesoDatos\obj\Debug\net8.0\ref\AccesoDatos.dll
